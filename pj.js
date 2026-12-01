@@ -34,6 +34,5 @@ if (xp <= 1000) {
 console.log('o heroi de nome ' + nome + ' esta no nivel ' + nivel);
 }
 
-//"O Herói de nome **{nome}** está no nível de **{nivel}**"
 
- d
+ 

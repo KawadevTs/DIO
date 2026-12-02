@@ -21,14 +21,17 @@ class heroi{
     }
 
 let H1 = new heroi("Guts", "30", "guerreiro")
-H1.atacar()
 let H2 = new heroi("Harry potter", "10", "mago")
-H2.atacar()
 let H3 = new heroi("Lee sin", "30", "monge")
-H3.atacar()
 let H4 = new heroi("Zed", "40", "Ninja")
-H4.atacar()
+
+let herois   = [H1, H2 , H3 , H4]
+
+for(let i = 0; i < herois.length; i++){
+        herois[i].atacar()
+}
     
+
 
 
 
